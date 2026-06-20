@@ -1,0 +1,20 @@
+SUCCESS: Worker 3 processed Task 2: input=20 result=400
+SUCCESS: Worker 2 processed Task 3: input=30 result=900
+SUCCESS: Worker 1 processed Task 1: input=10 result=100
+FAILED: Worker 4 failed Task 5: input=-5 error=negative data is not allowed: -5
+SUCCESS: Worker 5 processed Task 4: input=40 result=1600
+SUCCESS: Worker 3 processed Task 6: input=60 result=3600
+SUCCESS: Worker 1 processed Task 7: input=70 result=4900
+SUCCESS: Worker 5 processed Task 9: input=90 result=8100
+SUCCESS: Worker 2 processed Task 8: input=80 result=6400
+FAILED: Worker 4 failed Task 10: input=-10 error=negative data is not allowed: -10
+SUCCESS: Worker 1 processed Task 12: input=120 result=14400
+SUCCESS: Worker 3 processed Task 11: input=110 result=12100
+SUCCESS: Worker 2 processed Task 14: input=140 result=19600
+SUCCESS: Worker 5 processed Task 13: input=130 result=16900
+FAILED: Worker 4 failed Task 15: input=-15 error=negative data is not allowed: -15
+SUCCESS: Worker 1 processed Task 16: input=160 result=25600
+SUCCESS: Worker 3 processed Task 17: input=170 result=28900
+SUCCESS: Worker 5 processed Task 19: input=190 result=36100
+FAILED: Worker 4 failed Task 20: input=-20 error=negative data is not allowed: -20
+SUCCESS: Worker 2 processed Task 18: input=180 result=32400
